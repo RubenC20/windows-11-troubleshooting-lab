@@ -51,7 +51,7 @@ Commands practiced:
 - `tracert`
 
 Results:
-- IPv4 address: 172.25.5.79
+- IPv4 address: Private IPv4 address assigned by the network
 - Ping to 1.1.1.1: Successful
 - Packet loss: 0%
 - DNS lookup: Successful
